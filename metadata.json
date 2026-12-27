@@ -1,0 +1,6 @@
+{
+  "name": "خيارك الأول",
+  "description": "منصة خدمات رقمية وشحن رصيد ليبيانا والمدار وإنترنت LTT وتحويلات وبطاقات دولية في واجهة عربية تجريبية متكاملة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
